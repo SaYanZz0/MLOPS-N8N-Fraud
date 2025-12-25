@@ -1,0 +1,5 @@
+evidently>=0.4.15
+pandas
+scikit-learn
+nltk
+
